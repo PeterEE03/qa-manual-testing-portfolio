@@ -12,7 +12,6 @@ El objetivo es demostrar conocimientos en planificación, diseño, ejecución y 
 - Jira
 - Postman
 - MySQL
-- Microsoft Excel
 - Chrome DevTools
 
 ## Competencias demostradas
