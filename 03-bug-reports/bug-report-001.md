@@ -39,8 +39,13 @@ Se observa una discrepancia entre la imagen presentada y el producto correspondi
 
 ## Evidencias
 
-- BUG-001-problem-user.png
-- BUG-001-standard-user.png
+## Evidencia 1: Comportamiento observado
+
+[Defecto encontrado](Evidencia/BUG-001/problem_user.png)
+
+## Evidencia 2: Comportamiento de referencia
+
+[Comportamiento normal](Evidencia/BUG-001/standard_user.png)
 
 ## Impacto
 

@@ -1,24 +1,24 @@
-## PLAN DE PRUEBAS (TEST PLAN)
+# PLAN DE PRUEBAS (TEST PLAN)
 
 ## 1. Información general
 
-|        Campo           |         Descripción           |
-| Proyecto               | SauceDemo - E-commerce        |
-| Tipo de proyecto       | Aplicación web                |
-| Área                   | Aseguramiento de Calidad (QA) |
-| Responsable            | Pedro Escobar                 |
-| Tipo de pruebas        | Pruebas manuales              |
-| Estado                 | En planificación              | 
-| Versión                | 1.0                           |
+| Campo | Descripción |
+| :--- | :--- |
+| Proyecto | SauceDemo - E-commerce |
+| Tipo de proyecto | Aplicación web |
+| Área | Aseguramiento de Calidad (QA) |
+| Responsable | Pedro Escobar |
+| Tipo de pruebas | Pruebas manuales |
+| Estado | En planificación |
+| Versión | 1.0 |
 
 ## 2. Objetivo
-Verificar que las funcionalidades principales de la aplicación SauceDemo operen correctamente, cumpliendo con los comportamientos esperados por el usuario.
-Se evaluarán los procesos de autenticación, visualización de productos, gestión del carrito de compras y proceso de finalización de compra.
+
+Verificar que las funcionalidades principales de la aplicación SauceDemo operen correctamente, cumpliendo con los comportamientos esperados por el usuario. Se evaluarán los procesos de autenticación, visualización de productos, gestión del carrito de compras y proceso de finalización de compra.
 
 ## 3. Alcance de las pruebas
 
 ### Funcionalidades incluidas
-
 - Inicio de sesión.
 - Validación de credenciales.
 - Visualización del inventario de productos.
@@ -38,6 +38,7 @@ Se evaluarán los procesos de autenticación, visualización de productos, gesti
 - Pruebas de compatibilidad exhaustiva entre navegadores.
 
 ## 4. Tipos de pruebas
+
 - Pruebas funcionales.
 - Pruebas positivas.
 - Pruebas negativas.
@@ -48,23 +49,24 @@ Se evaluarán los procesos de autenticación, visualización de productos, gesti
 
 ## 5. Ambiente de pruebas
 
-| Elemento                 | Configuración                    |
-| Aplicación               | https://www.saucedemo.com/       |
-| Sistema operativo        | Windows 11                       |
-| Navegador                | Google Chrome                    |
-| Tipo de ejecución        | Manual                           |
-| Ambiente                 | Aplicación web de demostración   |
+| Elemento | Configuración |
+| :--- | :--- |
+| Aplicación | [SauceDemo](https://www.saucedemo.com/) |
+| Sistema operativo | Windows 11 |
+| Navegador | Google Chrome |
+| Tipo de ejecución | Manual |
+| Ambiente | Aplicación web de demostración |
 
-Las versiones exactas del navegador y sistema operativo se registrarán durante la ejecución.
+*Nota: Las versiones exactas del navegador y sistema operativo se registrarán durante la ejecución.*
 
 ## 6. Herramientas utilizadas
 
-- GitHub: almacenamiento y documentación del proyecto.
-- Google Chrome: ejecución de pruebas.
-- Chrome DevTools: inspección de elementos y errores.
-- Jira: práctica de gestión de incidencias.
-- Microsoft Excel: organización de casos de prueba.
-- Postman: pruebas de API complementarias.
+- **GitHub:** Almacenamiento y documentación del proyecto.
+- **Google Chrome:** Ejecución de pruebas.
+- **Chrome DevTools:** Inspección de elementos y errores.
+- **Jira:** Práctica de gestión de incidencias.
+- **Microsoft Excel:** Organización de casos de prueba.
+- **Postman:** Pruebas de API complementarias.
 
 ## 7. Criterios de entrada
 
@@ -84,11 +86,12 @@ Las versiones exactas del navegador y sistema operativo se registrarán durante 
 
 ## 9. Riesgos identificados
 
-| Riesgo                      | Impacto  | Mitigación                              |
-| Aplicación no disponible    | Alto     | Reintentar posteriormente               |
-| Cambios en la interfaz      | Medio    | Actualizar casos de prueba              |
-| Error de configuración      | Medio    | Revisar ambiente                        |
-| Credenciales inválidas      | Alto     | Verificar credenciales de demostración  |
+| Riesgo | Impacto | Mitigación |
+| :--- | :--- | :--- |
+| Aplicación no disponible | Alto | Reintentar posteriormente |
+| Cambios en la interfaz | Medio | Actualizar casos de prueba |
+| Error de configuración | Medio | Revisar ambiente |
+| Credenciales inválidas | Alto | Verificar credenciales de demostración |
 
 ## 10. Entregables
 
@@ -101,5 +104,4 @@ Las versiones exactas del navegador y sistema operativo se registrarán durante 
 
 ## 11. Conclusión
 
-Este plan establece las actividades necesarias para evaluar las principales funcionalidades de SauceDemo mediante 
-pruebas manuales, permitiendo identificar posibles defectos y documentar el comportamiento de la aplicación.
+Este plan establece las actividades necesarias para evaluar las principales funcionalidades de SauceDemo mediante pruebas manuales, permitiendo identificar posibles defectos y documentar el comportamiento de la aplicación.

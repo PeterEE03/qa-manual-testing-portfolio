@@ -2,109 +2,125 @@
 
 ## 1. Información general
 
-| Campo               | Descripción |
-| Proyecto            | SauceDemo   |
-| Módulo              | Login       |
-| Tipo de prueba      | Funcional   |
-| Prioridad general   | Alta        |
+| Campo | Descripción |
+| :--- | :--- |
+| Proyecto | SauceDemo |
+| Módulo | Login |
+| Tipo de prueba | Funcional |
+| Prioridad general | Alta |
 
 ## 2. Casos de prueba
 
 ### TC-LOGIN-001: Inicio de sesión exitoso
 
-- **Objetivo:** verificar el acceso con credenciales válidas.
-- **Precondición:** disponer de credenciales válidas de demostración.
-- **Datos:** usuario y contraseña válidos.
+- **Objetivo:** Verificar el acceso con credenciales válidas.
+- **Precondición:** Disponer de credenciales válidas de demostración.
+- **Datos:** Usuario y contraseña válidos.
 - **Pasos:**
   1. Abrir SauceDemo.
   2. Ingresar el usuario.
   3. Ingresar la contraseña.
   4. Presionar Login.
-- **Resultado esperado:** el sistema permite el acceso al inventario.
-- **Resultado obtenido:** el sistema permitio el acceso al inventario.
+- **Resultado esperado:** El sistema permite el acceso al inventario.
+- **Resultado obtenido:** El sistema permitió el acceso al inventario.
 - **Estado:** PASS.
 - **Prioridad:** Alta.
 
+---
+
 ### TC-LOGIN-002: Contraseña incorrecta
 
-- **Objetivo:** verificar el rechazo de credenciales incorrectas.
-- **Precondición:** acceder a la pantalla de login.
-- **Datos:** usuario válido y contraseña incorrecta.
+- **Objetivo:** Verificar el rechazo de credenciales incorrectas.
+- **Precondición:** Acceder a la pantalla de login.
+- **Datos:** Usuario válido y contraseña incorrecta.
 - **Pasos:**
   1. Ingresar el usuario válido.
   2. Ingresar una contraseña incorrecta.
   3. Presionar Login.
-- **Resultado esperado:** el sistema rechaza el acceso y muestra un mensaje de error.
-- **Resultado obtenido:** el sistema muestra el mensaje "Username and password do not match any user in this service".
+- **Resultado esperado:** El sistema rechaza el acceso y muestra un mensaje de error.
+- **Resultado obtenido:** El sistema muestra el mensaje `"Username and password do not match any user in this service"`.
 - **Estado:** PASS.
 - **Prioridad:** Alta.
 
+---
+
 ### TC-LOGIN-003: Usuario vacío
 
-- **Objetivo:** verificar la validación del campo usuario.
+- **Objetivo:** Verificar la validación del campo usuario.
 - **Pasos:**
   1. Abrir la aplicación.
   2. Dejar vacío el campo usuario.
   3. Ingresar una contraseña.
   4. Presionar Login.
-- **Resultado esperado:** el sistema solicita el nombre de usuario.
-- **Resultado obtenido:** el sistema muestra mensaje de "Username is required".
+- **Resultado esperado:** El sistema solicita el nombre de usuario.
+- **Resultado obtenido:** El sistema muestra el mensaje `"Username is required"`.
 - **Estado:** PASS.
 - **Prioridad:** Alta.
 
+---
+
 ### TC-LOGIN-004: Contraseña vacía
 
-- **Objetivo:** verificar la validación del campo contraseña.
+- **Objetivo:** Verificar la validación del campo contraseña.
 - **Pasos:**
   1. Ingresar un usuario válido.
   2. Dejar vacía la contraseña.
   3. Presionar Login.
-- **Resultado esperado:** el sistema solicita la contraseña.
-- **Resultado obtenido:** el sistema muestra mensaje de "Password is required".
+- **Resultado esperado:** El sistema solicita la contraseña.
+- **Resultado obtenido:** El sistema muestra el mensaje `"Password is required"`.
 - **Estado:** PASS.
 - **Prioridad:** Alta.
 
+---
+
 ### TC-LOGIN-005: Ambos campos vacíos
 
-- **Objetivo:** verificar la validación cuando no se ingresan credenciales.
+- **Objetivo:** Verificar la validación cuando no se ingresan credenciales.
 - **Pasos:**
   1. Abrir la aplicación.
   2. Dejar ambos campos vacíos.
   3. Presionar Login.
-- **Resultado esperado:** el sistema muestra un mensaje solicitando el usuario.
-- **Resultado obtenido:** pendiente de ejecución.
+- **Resultado esperado:** El sistema muestra un mensaje solicitando el usuario.
+- **Resultado obtenido:** Pendiente de ejecución *(Nota: revisar si ya se ejecutó, ya que el estado figura como PASS)*.
 - **Estado:** PASS.
 - **Prioridad:** Alta.
 
+---
+
 ### TC-LOGIN-006: Usuario inexistente
 
-- **Objetivo:** comprobar que no se permita el acceso con un usuario no registrado.
+- **Objetivo:** Comprobar que no se permita el acceso con un usuario no registrado.
 - **Pasos:**
   1. Ingresar un usuario inexistente.
   2. Ingresar una contraseña.
   3. Presionar Login.
-- **Resultado esperado:** el sistema rechaza el acceso.
-- **Resultado obtenido:** el sistema no permitió el acceso.
+- **Resultado esperado:** El sistema rechaza el acceso.
+- **Resultado obtenido:** El sistema no permitió el acceso.
 - **Estado:** PASS.
 - **Prioridad:** Media.
 
+---
+
 ### TC-LOGIN-007: Cerrar sesión
 
-- **Objetivo:** verificar que el usuario pueda cerrar su sesión.
-- **Precondición:** haber iniciado sesión correctamente.
+- **Objetivo:** Verificar que el usuario pueda cerrar su sesión.
+- **Precondición:** Haber iniciado sesión correctamente.
 - **Pasos:**
   1. Abrir el menú lateral.
   2. Seleccionar Logout.
-- **Resultado esperado:** el sistema cierra la sesión y regresa al login.
-- **Resultado obtenido:** el sistema cerro la sesión volviendo al login.
+- **Resultado esperado:** El sistema cierra la sesión y regresa al login.
+- **Resultado obtenido:** El sistema cerró la sesión volviendo al login.
 - **Estado:** PASS.
 - **Prioridad:** Alta.
 
 ## 3. Resumen
 
-Total de casos documentados: 7.
-PASS:7
-FAIL:0
-BLOCKED:0
-NOT RUN:0
-Los resultados pasaron sin ningun tipo de problema
+| Métrica | Cantidad |
+| :--- | :--- |
+| **Total de casos documentados** | **7** |
+| PASS | 7 |
+| FAIL | 0 |
+| BLOCKED | 0 |
+| NOT RUN | 0 |
+
+**Observación:** Los resultados pasaron sin ningún tipo de problema.
