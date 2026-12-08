@@ -1,54 +1,42 @@
 # BUG-003: Ordenamiento incorrecto de productos por precio
 
-## Información general
-
-- Proyecto: SauceDemo
-- Módulo: Inventory
-- Tipo: Defecto visual / funcional
-- Severidad: Baja (sujeta a evaluación del impacto)
-- Prioridad: Media (propuesta)
-- Estado: Reportado
-- Ambiente: Windows 11 / Google Chrome
+## Información General
+* **Proyecto:** SauceDemo
+* **Módulo:** Inventory
+* **Tipo:** Defecto visual / funcional
+* **Severidad:** Baja (sujeta a evaluación del impacto)
+* **Prioridad:** Alta (propuesta)
+* **Estado:** Reportado
+* **Ambiente:** Windows 11 / Google Chrome
 
 ## Descripción
-
-Al seleccionar la opción de ordenar los productos por precio de menor a mayor, el sistema podría mostrar los productos en un orden diferente al esperado.
+Al seleccionar cualquier opción para ordenar los productos, el sistema no responde como debería y muestra el mensaje de error: `Sorting is broken! This error has been reported to Backtrace`.
 
 ## Precondiciones
+1. Acceder a [SauceDemo](https://www.saucedemo.com/).
+2. Iniciar sesión con el usuario `error_user`.
+3. Encontrarse en la pantalla de inventario.
+4. Verificar visualmente los precios y nombres de los productos mostrados inicialmente.
 
-- Acceder a https://www.saucedemo.com/.
-- Iniciar sesión con un usuario de prueba.
-- Encontrarse en la pantalla de inventario.
-- Verificar los precios de los productos mostrados.
-
-## Pasos para reproducir
-
+## Pasos para Reproducir
 1. Iniciar sesión en SauceDemo.
 2. Ingresar al módulo de inventario.
-3. Ubicar el selector de ordenamiento.
-4. Seleccionar una opción del filtrado.
-5. Revisar el orden de los precios de los productos.
+3. Ubicar el selector de ordenamiento (dropdown de filtrado).
+4. Seleccionar cualquier opción de filtrado disponible.
+5. Revisar si ocurre el cambio de orden en los productos.
 
-## Resultado esperado
+## Resultados
+* **Resultado esperado:** Los productos deben reorganizarse y mostrarse ordenados correctamente de acuerdo a la opción seleccionada.
+* **Resultado obtenido:** El sistema no responde a ninguna opción de filtrado como se espera y arroja una alerta de error en la interfaz.
 
-Los productos deben mostrarse ordenados de acuerdo a la opción seleccionada
-
-## Resultado obtenido
-
-Al seleccionar un tipo de ordenamiento usando el filtro no responde ninguna opción el sistema como se espera
-
-## Evidencia
-
-
+## Evidencia: Comportamiento Observado
+* [Defecto encontrado](Evidencia/BUG-002/error_user.png)
 
 ## Impacto
-
-Si el defecto se reproduce, puede dificultar que el usuario encuentre productos según su precio y afectar la experiencia de navegación en el inventario.
+La persistencia de este defecto impide por completo que el usuario organice los artículos por precio o nombre. Esto dificulta la búsqueda de productos específicos y afecta negativamente la experiencia de navegación en el inventario.
 
 ## Observaciones
+Este reporte debe marcarse como **Confirmado** únicamente después de reproducir el comportamiento en un entorno limpio y guardar la evidencia correspondiente.
 
-Este reporte debe marcarse como confirmado únicamente después de reproducir el comportamiento y guardar la evidencia correspondiente.
-
-## Estado
-
-Reportado para revisión.
+## Estado Actual
+* Reportado para revisión.
